@@ -3,6 +3,7 @@ class Solution :
     def maxProfit(self, stockprice: list[int]) -> int : 
         n = len(stockprice)  
 
+
         # BRUTE FORCE SOLUTION   
         # maxProfit = 0 
         # for i in range(n) : 
